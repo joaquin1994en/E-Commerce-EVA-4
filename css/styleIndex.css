@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --Color1: #202840;
+  --Color2: #8095BF;
+  --Color3: #A3B5D9;
+  --Color4: #CEDEF2;
+  --Color5: #F2F2F2;
+  --Color6: #159A9C;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+
+p {
+  font-size: 18px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto; /* Centrar horizontalmente en el contenedor */
+}
+
+.information {
+  width: 70%;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  padding: 25px 75px;
+  margin-top: -75px;
+  background-color: #fff;
+}
+
+.information-content {
+  text-align: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+.information-1 img {
+  width: 35px;
+}
+
+h3 {
+  font-size: 17px;
+  color: #202840;
+  text-transform: capitalize;
+}
+
+.information-1 p {
+  margin-bottom: 0;
+}
+
+.container_product{
+
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+ .products {
+  padding: 0 0 100px 0;
+  text-align: center;
+}
+.product-content {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px;
+  margin: -10px;
+}
+
+.products h2 {
+  font-size: 40px;
+  color: #202840;
+  text-transform: capitalize;
+  margin-bottom: 35px;
+}
+
+.product {
+  text-align: center;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  padding: 35px;
+  margin: 10px;
+}
+
+.product img {
+  width: 150px;
+  height: 150px;
+  margin-bottom: 15px;
+  border-radius: 75px;
+}
+
+.product h3 {
+  font-size: 25px;
+  color: #159A9C;
+  
+}
+
+.product p {
+  font-size: 35px;
+  margin: 0;
+  color: #202840;
+  font-weight: 600;
+}
+
+.input_cantidad {
+  padding: 12px 12px;
+  border: 1px solid #159A9C;
+  outline: none;
+  background-color: #fff;
+  text-align: center;
+  margin-right: 5px;
+}
+
+form {
+  display: flex;
+  justify-content: center;
+}
+
+input {
+  padding: 12px 35px;
+  border-radius: 25px;
+  border: 2px solid #159A9C;
+  outline: none;
+  background-color: #fff;
+  margin-right: auto;
+}

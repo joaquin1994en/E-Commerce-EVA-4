@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aqua Pura | Perfil</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" crossorigin="anonymous" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/profile.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark full-width-navbar">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="productos.html">Aqua Pura</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" data-nav href="productos.html">Productos</a></li>
+            <li class="nav-item"><a class="nav-link" data-nav href="carrito.html">Carrito</a></li>
+            <li class="nav-item"><a class="nav-link" data-nav href="purchase_history.html">Historial</a></li>
+            <li class="nav-item"><a class="nav-link" data-nav href="profile.html">Perfil</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container_profile mt-4">
+      <div class="card shadow-sm">
+        <div class="card-body">
+          <h2 class="titulo">Resumen del perfil</h2>
+          <p class="lead mb-1" id="profile-name">Cliente Aqua Pura</p>
+          <p class="mb-1"><strong>Correo:</strong> <span id="profile-email">correo@aquapura.cl</span></p>
+          <p class="mb-1"><strong>Dirección:</strong> <span id="profile-address">Dirección por defecto</span></p>
+          <p class="mb-3"><strong>Teléfono:</strong> <span id="profile-phone">+56 9 0000 0000</span></p>
+          <hr />
+          <h3 class="titulo">Actualización de datos</h3>
+          <form class="row g-3 mt-2">
+            <div class="col-12">
+              <label for="profileEmailInput" class="form-label">Email</label>
+              <input type="email" id="profileEmailInput" class="form-control" placeholder="cliente@aquapura.cl" />
+            </div>
+            <div class="col-12">
+              <label for="profileAddressInput" class="form-label">Dirección</label>
+              <input type="text" id="profileAddressInput" class="form-control" placeholder="Av. Providencia" />
+            </div>
+            <div class="col-md-6">
+              <label for="profileNumberInput" class="form-label">Número dirección</label>
+              <input type="text" id="profileNumberInput" class="form-control" placeholder="1234" />
+            </div>
+            <div class="col-md-6">
+              <label for="profileCommuneInput" class="form-label">Comuna</label>
+              <input type="text" id="profileCommuneInput" class="form-control" placeholder="Providencia" />
+            </div>
+            <div class="col-12">
+              <label for="profilePhoneInput" class="form-label">Teléfono</label>
+              <input type="tel" id="profilePhoneInput" class="form-control" placeholder="+56 9 4567 8901" />
+            </div>
+            <div class="col-md-6">
+              <label for="oldPassword" class="form-label">Contraseña anterior</label>
+              <input type="password" id="oldPassword" class="form-control" />
+            </div>
+            <div class="col-md-6">
+              <label for="newPassword" class="form-label">Contraseña nueva</label>
+              <input type="password" id="newPassword" class="form-control" />
+            </div>
+            <div class="col-md-6">
+              <label for="confirmPassword" class="form-label">Confirmar contraseña</label>
+              <input type="password" id="confirmPassword" class="form-control" />
+            </div>
+            <div class="col-12 text-center mb-3">
+              <button type="button" class="btn btn-primary" style="background-color: #43a3a5; border-color: #43a3a5">Actualizar perfil</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <footer class="text-center text-lg-start text-white" style="background-color: #43a3a5">
+      <div class="container-fluid">
+        <section>
+          <div class="row">
+            <div class="col-md-3 col-lg-3 col-xl-3 col-sm-6 mx-auto mt-3">
+              <h3 class="text-uppercase mb-4 font-weight-bold">Aqua Pura</h3>
+              <p>Ante cualquier duda o consulta, no dudes en ponerte en contacto con nosotros :)</p>
+            </div>
+            <div class="col-md-4 col-lg-3 col-xl-3 col-sm-6 mx-auto mt-3">
+              <h6 class="text-uppercase mb-4 font-weight-bold">Políticas y Procedimientos</h6>
+              <p><a class="text-white" style="text-decoration: none">Garantía y Satisfacción</a></p>
+              <p><a class="text-white" style="text-decoration: none">Políticas de devolución o cambio</a></p>
+              <p><a class="text-white" style="text-decoration: none">Tienda</a></p>
+            </div>
+            <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
+              <h6 class="text-uppercase mb-4 font-weight-bold">¡Contáctanos!</h6>
+              <p><i class="fas fa-home me-2"></i>Calle Falsa #123</p>
+              <p><i class="fas fa-envelope me-2"></i>ventas@aquapura.cl</p>
+              <p><i class="fas fa-phone me-2"></i>+56 9 1234 5678</p>
+              <p><i class="fas fa-phone me-2"></i>+56 9 8765 4321</p>
+            </div>
+          </div>
+        </section>
+        <hr class="my-3" />
+        <section class="p-3 pt-0">
+          <div class="row d-flex align-items-center justify-content-center">
+            <div class="col-md-7 col-lg-8 text-center d-flex justify-content-center flex-wrap gap-2">
+              <a class="btn btn-outline-light btn-floating m-1 text-white" href="https://www.facebook.com/?locale=es_LA"><i class="fab fa-facebook-f"></i> Facebook</a>
+              <a class="btn btn-outline-light btn-floating m-1 text-white" href="https://twitter.com/i/flow/login"><i class="fab fa-twitter"></i> Twitter</a>
+              <a class="btn btn-outline-light btn-floating m-1 text-white" href="https://www.instagram.com/"><i class="fab fa-instagram"></i> Instagram</a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+    <script src="js/static-site.js"></script>
+  </body>
+</html>

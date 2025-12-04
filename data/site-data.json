@@ -1,0 +1,99 @@
+{
+  "user": {
+    "firstName": "María",
+    "lastName": "López",
+    "email": "maria.lopez@example.com",
+    "address": "Av. Providencia",
+    "numberAddress": "1234",
+    "commune": "Providencia",
+    "phone": "+56 9 4567 8901"
+  },
+  "products": [
+    {
+      "id": 1,
+      "name": "Pack Botellones 20L",
+      "price": 10990,
+      "quantity": 12,
+      "image": "assets/img/recarga-de-20-litros-agua-purificada.jpg",
+      "description": "Recarga purificada de 20 litros lista para dispensadores."
+    },
+    {
+      "id": 2,
+      "name": "Recarga 10L",
+      "price": 6990,
+      "quantity": 28,
+      "image": "assets/img/recarga-de-10-litros-agua-purificada.jpg",
+      "description": "Formato portátil de 10 litros ideal para departamentos."
+    },
+    {
+      "id": 3,
+      "name": "Dispensador Premium",
+      "price": 34990,
+      "quantity": 6,
+      "image": "assets/img/Dispensador-Premium_2.jpg",
+      "description": "Dispensador doble temperatura con acabados inoxidables."
+    },
+    {
+      "id": 4,
+      "name": "Botella Deportiva 1L",
+      "price": 5990,
+      "quantity": 40,
+      "image": "assets/img/deportista.jpg",
+      "description": "Botella reutilizable libre de BPA pensada para entrenamientos."
+    },
+    {
+      "id": 5,
+      "name": "Vasos Compostables (20u)",
+      "price": 2990,
+      "quantity": 55,
+      "image": "assets/img/cono-de-papel-para-agua-200.jpg",
+      "description": "Set de vasos 200 ml compostables certificados."
+    }
+  ],
+  "cart": [
+    { "id": 1, "productId": 1, "quantity": 1 },
+    { "id": 2, "productId": 4, "quantity": 2 }
+  ],
+  "purchaseHistory": [
+    {
+      "id": 101,
+      "date": "2025-11-10 10:20",
+      "total": 22970,
+      "items": [
+        { "productId": 1, "quantity": 1, "unitPrice": 10990 },
+        { "productId": 4, "quantity": 2, "unitPrice": 5990 }
+      ]
+    },
+    {
+      "id": 102,
+      "date": "2025-10-27 18:45",
+      "total": 13980,
+      "items": [
+        { "productId": 2, "quantity": 2, "unitPrice": 6990 }
+      ]
+    }
+  ],
+  "sales": [
+    {
+      "id": 501,
+      "customer": "María López",
+      "total": 22970,
+      "date": "2025-11-10 10:20",
+      "items": [
+        { "productId": 1, "quantity": 1, "unitPrice": 10990 },
+        { "productId": 4, "quantity": 2, "unitPrice": 5990 }
+      ]
+    },
+    {
+      "id": 502,
+      "customer": "Eduardo Díaz",
+      "total": 17980,
+      "date": "2025-11-15 09:05",
+      "items": [
+        { "productId": 2, "quantity": 1, "unitPrice": 6990 },
+        { "productId": 5, "quantity": 4, "unitPrice": 2990 }
+      ]
+    }
+  ],
+  "latestSaleId": 501
+}
